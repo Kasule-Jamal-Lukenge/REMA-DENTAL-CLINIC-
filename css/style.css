@@ -1,0 +1,170 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Public Sans', sans-serif;
+}
+
+:root{
+    --PrimaryColor: #075e89;
+    --LightColor: #FFF;
+    --SecondaryColor: #f99a00;
+    --DarkColor: #585858;
+}
+.primary-color{
+    background-color: var(--PrimaryColor); 
+}
+/* #topbar .bi{
+    color: var(--PrimaryColor)!important;
+} */
+/* Header CSS */
+.top-header.span{
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+/* Navbar style */
+.nav-item .nav-link{
+    font-size: 12px;
+    font-weight: 400px;
+    color: var(--DarkColor)!important;
+    margin-left: 5px!important;
+}
+
+.nav-item .active{
+    color: var(--PrimaryColor)!important;
+    font-weight: 500!important;
+}
+
+.hero .carousel-item img{
+    height: 600px;
+    background-size: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero .carousel-item::before{
+    content: '';
+    background-color: #042e42;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    opacity: .7;
+}
+
+.hero .carousel-item .carousel-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+.hero .carousel-topics{
+    text-align: center;
+    width: 70%;
+}
+
+.hero .carousel-heading-topics{
+    color: var(--LightColor);
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.hero.carousel-heading-topics span{
+    color: var(--SecondaryColor);
+} 
+
+.hero .carousel-item p{
+    font-size: 16px;
+    color: var(--LightColor)
+}
+
+/* Student Info */
+.std-info .info-icons{
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+}
+
+.std-info .card-title{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.std-info .p{
+    font-size: 15px;
+}
+
+.btn-outline-dark{
+    border-color: var(--PrimaryColor)!important;
+    background-color: var(--PrimaryColor)!important;
+    color: var(--LightColor)!important;
+}
+
+.btn-outline-dark:hover{
+    border-color: var(--PrimaryColor)!important;
+    background-color: transparent!important;
+    color: var(--PrimaryColor)!important;
+}
+
+/* Course Section */
+.course-heading{
+    color: var(--DarkColor);
+    cursor: pointer;
+}
+.course-heading:hover{
+    color: var(--PrimaryColor);
+}
+.course-section p{
+    font-size: 14.5px;
+}
+
+/* testimonials style */
+.testimonials .item  h3{
+    color: var(--SecondaryColor); 
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.testimonials .item  h4{
+    font-size: 15px;
+}
+
+.testimonials .tm-people{
+    width: 60px;
+    height: 60px;
+    border-radius:50%;
+    object-fit: cover;
+}
+
+.testimonials .des{
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+    color: var(--DarkColor);
+}
+
+.gold-star {
+    color: #FFD700;
+    font-size: 16px;
+    margin-right: 2px;
+}
+
+.star-rating {
+    display: flex;
+    align-items: center;
+}
+/* Footer */
+footer{
+    background-color: var(--PrimaryColor);
+    color: var(--LightColor);
+}
+li{
+    list-style:none;
+}
